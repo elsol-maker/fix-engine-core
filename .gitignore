@@ -1,0 +1,8 @@
+target/
+bin/
+.vscode/
+*.zip
+*.jar
+.settings/
+.project
+.classpath
